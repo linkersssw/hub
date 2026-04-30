@@ -1,0 +1,36 @@
+schema-version: 1
+
+hotbar:
+  lock-managed-items: true
+  items:
+    server_selector:
+      slot: 4
+      item:
+        material: NETHER_STAR
+        amount: 1
+        name: "<yellow><bold>Выбор сервера"
+        lore:
+          - "<gray>Выберите игровой режим"
+        glow: true
+      actions:
+        - type: OPEN_MENU
+          menu: server_selector
+
+    player_visibility:
+      slot: 8
+      behavior: PLAYER_VISIBILITY_TOGGLE
+      states:
+        shown:
+          item:
+            material: LIME_DYE
+            amount: 1
+            name: "<green>Игроки видимы"
+            lore:
+              - "<gray>ПКМ, чтобы скрыть игроков"
+        hidden:
+          item:
+            material: GRAY_DYE
+            amount: 1
+            name: "<red>Игроки скрыты"
+            lore:
+              - "<gray>ПКМ, чтобы показать игроков"

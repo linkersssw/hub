@@ -1,0 +1,73 @@
+schema-version: 1
+
+prefix: "<aqua><bold>Хаб</bold></aqua> <dark_gray>|</dark_gray>"
+
+general:
+  no-permission: "<prefix> <red>У вас нет прав."
+  player-only: "<prefix> <red>Эту команду может использовать только игрок."
+  reload-success: "<prefix> <green>Конфиги перезагружены за <time>мс."
+  reload-failed: "<prefix> <red>Перезагрузка не удалась. Предыдущая рабочая конфигурация всё ещё активна."
+  validation-error: "<prefix> <red>Ошибка в <file>:<path>: <message>"
+
+hubcore:
+  info:
+    header: "<dark_gray>----- <aqua><bold>Ядро хаба</bold></aqua> <dark_gray>-----"
+    version: "<gray>Версия: <white><version>"
+    config: "<gray>Конфиг: <status>"
+    reload: "<gray>Перезагрузки: <white><successes></white> успешно <dark_gray>/</dark_gray> <white><failures></white> с ошибкой"
+    spawn: "<gray>Спавн: <status>"
+    proxy: "<gray>Прокси: <white><mode></white> <dark_gray>(<channel>)"
+    proxy-status: "<gray>Прокси-адаптер: <white><adapter></white> <dark_gray>(резерв: <fallback>, транспорт: <transport>, ожидание: <pending>)"
+    hotbar: "<gray>Предметов в хотбаре: <white><count>"
+    hotbar-status: "<gray>Синхронизация хотбара: <white><reconciled></white> игроков лобби при последней успешной перезагрузке"
+    menus: "<gray>Загружено меню: <white><count>"
+    menus-status: "<gray>Синхронизация меню: <white><closed></white> открытых меню закрыто при последней успешной перезагрузке"
+
+status:
+  loaded: "<green>загружено"
+  enabled: "<green>включено"
+  disabled: "<red>выключено"
+  set: "<green>установлен"
+  not-set: "<red>не установлен"
+
+technical:
+  ready: "<green>готов"
+  active: "<yellow>активен"
+  stateless: "<gray>без состояния"
+
+spawn:
+  not-set: "<prefix> <red>Спавн лобби не установлен."
+  set: "<prefix> <green>Спавн лобби установлен."
+  out-of-scope: "<prefix> <red>Этот мир не входит в область лобби."
+  save-failed: "<prefix> <red>Не удалось сохранить спавн лобби. Проверьте консоль."
+  teleport-failed: "<prefix> <red>Не удалось телепортировать на спавн лобби."
+
+menu:
+  unknown: "<prefix> <red>Меню <menu> не существует."
+
+proxy:
+  already-connected: "<prefix> <gray>You are already in <yellow><server></yellow>."
+  connecting: "<prefix> <gray>Отправляем вас на <yellow><server><gray>..."
+  already-connecting: "<prefix> <gray>Ваш запрос на подключение уже выполняется."
+  connect-cooldown: "<prefix> <gray>Подождите <yellow><seconds>с</yellow> перед повторным переходом на другой сервер."
+  unavailable: "<prefix> <red>Прокси-подключение недоступно."
+  unknown-server: "<prefix> <red>Сервер <yellow><server></yellow> не существует."
+  server-offline: "<prefix> <red>Сервер <yellow><server></yellow> сейчас недоступен."
+  player-not-found: "<prefix> <red>Не удалось перенести вас: ваша сессия на прокси не найдена."
+  timeout: "<prefix> <red>Подключение к <yellow><server></yellow> превысило время ожидания. Попробуйте снова."
+  error: "<prefix> <red>Не удалось отправить вас на <yellow><server></yellow>."
+  blocked-offline: "<prefix> <red>Сервер <yellow><server></yellow> сейчас недоступен."
+  blocked-not-registered: "<prefix> <red>Сервер <yellow><server></yellow> не настроен."
+  blocked-unknown: "<prefix> <red>Состояние сервера <yellow><server></yellow> еще проверяется."
+
+protection:
+  blocked: "<prefix> <red>Это действие нельзя выполнять в лобби."
+
+visibility:
+  hidden: "<prefix> <gray>Игроки теперь скрыты."
+  shown: "<prefix> <gray>Игроки теперь видимы."
+  cooldown: "<prefix> <gray>Подождите <yellow><seconds>с</yellow> перед повторным переключением игроков."
+
+lobby:
+  unavailable: "<prefix> <red>Lobby is temporarily unavailable. Returning you to hub."
+  teleport-success: "<prefix> <green>Телепортируем вас на лобби <yellow><world></yellow>"

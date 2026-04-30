@@ -1,0 +1,6 @@
+schema-version: 1
+
+# Runtime-данные. Используйте /sethub в игре, чтобы записать спавн текущего мира.
+# Используйте /sethub global, чтобы записать глобальный fallback-спавн старого hub-flow.
+spawns:
+  worlds: {}

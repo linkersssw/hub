@@ -1,0 +1,118 @@
+schema-version: 1
+
+server:
+  id: hub
+  # MAIN_HUB = центральний хаб.
+  # MODE_LOBBY = лоббі конкретного режиму, наприклад TNT Run.
+  role: MAIN_HUB
+  # Для MAIN_HUB залишайте порожнім.
+  # Для MODE_LOBBY вкажіть id режиму, наприклад: tntrun.
+  mode-id: ""
+
+# Список live lobby-світів, між якими mode lobby буде розподіляти гравців.
+# HubCore не створює ці світи сам: підготуйте world folders перед запуском сервера.
+# Для hub-main тримайте enabled: false.
+# Для mode-lobby-tntrun змініть server.role на MODE_LOBBY, server.mode-id на tntrun
+# і поставте lobby-distribution.enabled: true.
+lobby-distribution:
+  enabled: false
+  auto-load-worlds-on-start: true
+  preload-spawn-chunks-on-start: true
+  preload-radius-chunks: 4
+
+commands:
+  hubcore:
+    permission: hub.admin
+  hub:
+    permission: ""
+    mode-lobby-target-server: hub
+  sethub:
+    permission: hub.admin
+
+debug:
+  enabled: false
+
+worlds:
+  # Используйте ALL на отдельном hub-сервере.
+  # Используйте WHITELIST, если Paper-сервер общий.
+  mode: ALL
+  names: []
+
+spawn:
+  teleport-on-join: true
+  teleport-on-respawn: true
+  void-rescue: true
+
+join:
+  heal: true
+  feed: true
+  extinguish: true
+  clear-inventory: true
+  cleanup:
+    clear-cursor: true
+    reset-exp: false
+    clear-potion-effects: false
+  gamemode: ADVENTURE
+  actions:
+    - type: MESSAGE
+      message: "<gray>Добро пожаловать, <aqua><player><gray>."
+    - type: TITLE
+      title: "<aqua><bold>ХАБ"
+      subtitle: "<white>Выберите режим"
+      fade-in: 10
+      stay: 40
+      fade-out: 10
+    - type: ACTIONBAR
+      message: "<yellow>Используйте предмет выбора, чтобы выбрать сервер"
+    - type: SOUND
+      sound: minecraft:entity.player.levelup
+      volume: 1.0
+      pitch: 1.0
+
+proxy:
+  mode: VELOCITY
+  # Оставьте hub:connect при использовании сопутствующего плагина Velocity.
+  channel: hub:connect
+  request-timeout-ms: 5000
+  connect-cooldown-ms: 2000
+  fallback:
+    # Резервный режим для старых прокси. В обычной рабочей среде держите выключенным.
+    enabled: false
+    mode: BUNGEE_COMPAT
+    channel: BungeeCord
+
+server-status:
+  enabled: true
+  channel: hub:status
+  update-interval-seconds: 5
+  request-timeout-ms: 3000
+  stale-after-seconds: 15
+  max-servers-per-request: 128
+  show-in-menu: true
+  click:
+    block-offline: true
+    block-not-registered: true
+    unknown-policy: BLOCK
+
+protection:
+  block-break: true
+  block-place: true
+  block-interact: true
+  item-drop: true
+  item-pickup: true
+  pvp: true
+  hunger: true
+  weather: true
+  damage: true
+  mob-spawn: true
+  death-message: true
+  offhand-swap: true
+  message-cooldown-ms: 1500
+
+visibility:
+  enabled: true
+  default-mode: SHOWN
+  toggle-cooldown-ms: 3000
+
+placeholders:
+  placeholderapi: true

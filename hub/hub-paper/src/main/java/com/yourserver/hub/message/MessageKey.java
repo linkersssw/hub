@@ -1,0 +1,156 @@
+package com.yourserver.hub.message;
+
+public enum MessageKey {
+    GENERAL_NO_PERMISSION("general.no-permission"),
+    GENERAL_PLAYER_ONLY("general.player-only"),
+    GENERAL_RELOAD_SUCCESS("general.reload-success"),
+    GENERAL_RELOAD_FAILED("general.reload-failed"),
+    GENERAL_VALIDATION_ERROR("general.validation-error"),
+
+    HUBCORE_INFO_HEADER("hubcore.info.header"),
+    HUBCORE_INFO_VERSION("hubcore.info.version"),
+    HUBCORE_INFO_CONFIG("hubcore.info.config"),
+    HUBCORE_INFO_RELOAD("hubcore.info.reload"),
+    HUBCORE_INFO_SPAWN("hubcore.info.spawn"),
+    HUBCORE_INFO_PROXY("hubcore.info.proxy"),
+    HUBCORE_INFO_PROXY_STATUS("hubcore.info.proxy-status"),
+    HUBCORE_INFO_HOTBAR("hubcore.info.hotbar"),
+    HUBCORE_INFO_HOTBAR_STATUS("hubcore.info.hotbar-status"),
+    HUBCORE_INFO_MENUS("hubcore.info.menus"),
+    HUBCORE_INFO_MENUS_STATUS("hubcore.info.menus-status"),
+
+    HUBCORE_USAGE_DEBUG_LOBBY("hubcore.usage.debug-lobby"),
+    HUBCORE_USAGE_LOBBYWORLD_LOAD("hubcore.usage.lobbyworld-load"),
+    HUBCORE_USAGE_LOBBYWORLD_DRAIN("hubcore.usage.lobbyworld-drain"),
+    HUBCORE_USAGE_LOBBYWORLD_TP("hubcore.usage.lobbyworld-tp"),
+    HUBCORE_USAGE_LOBBYWORLD_ROOT("hubcore.usage.lobbyworld-root"),
+
+    HUBCORE_LOBBYWORLD_CREATE_REMOVED("hubcore.lobbyworld.create-removed"),
+    HUBCORE_LOBBYWORLD_NOT_REGISTERED("hubcore.lobbyworld.not-registered"),
+    HUBCORE_LOBBYWORLD_NOT_LOADED("hubcore.lobbyworld.not-loaded"),
+    HUBCORE_LOBBYWORLD_TELEPORT_TARGET_ERROR("hubcore.lobbyworld.teleport-target-error"),
+    HUBCORE_LOBBYWORLD_NO_TELEPORT_TARGET("hubcore.lobbyworld.no-teleport-target"),
+    HUBCORE_LOBBYWORLD_TELEPORT_START("hubcore.lobbyworld.teleport-start"),
+    HUBCORE_LOBBYWORLD_TELEPORT_START_FAILED("hubcore.lobbyworld.teleport-start-failed"),
+    HUBCORE_LOBBYWORLD_TELEPORT_FAILED("hubcore.lobbyworld.teleport-failed"),
+    HUBCORE_LOBBYWORLD_TELEPORT_SUCCESS("hubcore.lobbyworld.teleport-success"),
+    HUBCORE_LOBBYWORLD_TELEPORT_NOT_COMPLETED("hubcore.lobbyworld.teleport-not-completed"),
+    HUBCORE_LOBBYWORLD_OPERATION_RESULT("hubcore.lobbyworld.operation-result"),
+
+    HUBCORE_STATUS_DEBUG_HEADER("hubcore.status-debug.header"),
+    HUBCORE_STATUS_DEBUG_PROXY_MODE("hubcore.status-debug.proxy-mode"),
+    HUBCORE_STATUS_DEBUG_CHANNELS("hubcore.status-debug.channels"),
+    HUBCORE_STATUS_DEBUG_POLLING("hubcore.status-debug.polling"),
+    HUBCORE_STATUS_DEBUG_LAST_UPDATE("hubcore.status-debug.last-update"),
+    HUBCORE_STATUS_DEBUG_PENDING("hubcore.status-debug.pending"),
+    HUBCORE_STATUS_DEBUG_SERVER_IDS("hubcore.status-debug.server-ids"),
+    HUBCORE_STATUS_DEBUG_SERVER_LINE("hubcore.status-debug.server-line"),
+    HUBCORE_STATUS_DEBUG_EXTRA_STALE("hubcore.status-debug.extra-stale"),
+    HUBCORE_STATUS_DEBUG_EXTRA_MESSAGE("hubcore.status-debug.extra-message"),
+    HUBCORE_STATUS_DEBUG_LAST_DECODE_ERROR("hubcore.status-debug.last-decode-error"),
+    HUBCORE_STATUS_DEBUG_LAST_TIMEOUT("hubcore.status-debug.last-timeout"),
+
+    HUBCORE_LOBBY_DEBUG_HEADER("hubcore.lobby-debug.header"),
+    HUBCORE_LOBBY_DEBUG_SERVER("hubcore.lobby-debug.server"),
+    HUBCORE_LOBBY_DEBUG_DISTRIBUTION("hubcore.lobby-debug.distribution"),
+    HUBCORE_LOBBY_DEBUG_REGISTRY("hubcore.lobby-debug.registry"),
+    HUBCORE_LOBBY_DEBUG_RELOAD("hubcore.lobby-debug.reload"),
+    HUBCORE_LOBBY_DEBUG_WORLDS_EMPTY("hubcore.lobby-debug.worlds-empty"),
+    HUBCORE_LOBBY_DEBUG_WORLDS_HEADER("hubcore.lobby-debug.worlds-header"),
+    HUBCORE_LOBBY_DEBUG_WORLD_LINE("hubcore.lobby-debug.world-line"),
+    HUBCORE_LOBBY_DEBUG_ASSIGNMENT_EMPTY("hubcore.lobby-debug.assignment-empty"),
+    HUBCORE_LOBBY_DEBUG_ASSIGNMENT("hubcore.lobby-debug.assignment"),
+    HUBCORE_LOBBY_DEBUG_ASSIGNMENT_CANDIDATES("hubcore.lobby-debug.assignment-candidates"),
+
+    STATUS_LOADED("status.loaded"),
+    STATUS_ENABLED("status.enabled"),
+    STATUS_DISABLED("status.disabled"),
+    STATUS_READY("technical.ready"),
+    STATUS_ACTIVE("technical.active"),
+    STATUS_STATELESS("technical.stateless"),
+    STATUS_SET("status.set"),
+    STATUS_NOT_SET("status.not-set"),
+
+    VALUE_NONE("values.none"),
+    VALUE_NEVER("values.never"),
+    VALUE_EMPTY("values.empty"),
+    VALUE_YES("values.yes"),
+    VALUE_NO("values.no"),
+    VALUE_UNKNOWN("values.unknown"),
+    VALUE_NOT_APPLICABLE("values.not-applicable"),
+    VALUE_REASON_DISABLED("values.reasons.disabled"),
+    VALUE_REASON_MISSING("values.reasons.missing"),
+    VALUE_REASON_FOLDER_MISSING("values.reasons.folder-missing"),
+    VALUE_REASON_NOT_LOADED("values.reasons.not-loaded"),
+    VALUE_REASON_LOAD_FAILED("values.reasons.load-failed"),
+    VALUE_REASON_SPAWN_INVALID("values.reasons.spawn-invalid"),
+    VALUE_REASON_FAILED("values.reasons.failed"),
+    VALUE_REASON_DRAINING("values.reasons.draining"),
+    VALUE_REASON_WORLD_NOT_LOADED("values.reasons.world-not-loaded"),
+    VALUE_REASON_NOT_ACCEPTING("values.reasons.not-accepting"),
+    VALUE_REASON_FULL("values.reasons.full"),
+    VALUE_REASON_READY("values.reasons.ready"),
+    VALUE_REASON_ALL_FULL("values.reasons.all-full"),
+    VALUE_REASON_NO_READY_CANDIDATES("values.reasons.no-ready-candidates"),
+    VALUE_REASON_PLAYER_OFFLINE("values.reasons.player-offline"),
+    VALUE_REASON_DISTRIBUTION_DISABLED("values.reasons.distribution-disabled"),
+    VALUE_REASON_NO_AVAILABLE_CANDIDATE("values.reasons.no-available-candidate"),
+    VALUE_REASON_LEAST_LIVE_OVER_SOFT("values.reasons.least-live-over-soft"),
+    VALUE_REASON_LEAST_LIVE_BELOW_SOFT("values.reasons.least-live-below-soft"),
+
+    SERVER_STATUS_ONLINE("server-status-labels.online"),
+    SERVER_STATUS_OFFLINE("server-status-labels.offline"),
+    SERVER_STATUS_UNAVAILABLE("server-status-labels.unavailable"),
+    SERVER_STATUS_CHECKING("server-status-labels.checking"),
+
+    SPAWN_NOT_SET("spawn.not-set"),
+    SPAWN_SET("spawn.set"),
+    SPAWN_OUT_OF_SCOPE("spawn.out-of-scope"),
+    SPAWN_SAVE_FAILED("spawn.save-failed"),
+    SPAWN_TELEPORT_FAILED("spawn.teleport-failed"),
+
+    MENU_UNKNOWN("menu.unknown"),
+
+    PROXY_CONNECTING("proxy.connecting"),
+    PROXY_ALREADY_CONNECTED("proxy.already-connected"),
+    PROXY_ALREADY_CONNECTING("proxy.already-connecting"),
+    PROXY_CONNECT_COOLDOWN("proxy.connect-cooldown"),
+    PROXY_UNAVAILABLE("proxy.unavailable"),
+    PROXY_UNKNOWN_SERVER("proxy.unknown-server"),
+    PROXY_SERVER_OFFLINE("proxy.server-offline"),
+    PROXY_PLAYER_NOT_FOUND("proxy.player-not-found"),
+    PROXY_TIMEOUT("proxy.timeout"),
+    PROXY_ERROR("proxy.error"),
+    PROXY_BLOCKED_OFFLINE("proxy.blocked-offline"),
+    PROXY_BLOCKED_NOT_REGISTERED("proxy.blocked-not-registered"),
+    PROXY_BLOCKED_UNKNOWN("proxy.blocked-unknown"),
+
+    PROTECTION_BLOCKED("protection.blocked"),
+
+    VISIBILITY_HIDDEN("visibility.hidden"),
+    VISIBILITY_SHOWN("visibility.shown"),
+    VISIBILITY_COOLDOWN("visibility.cooldown"),
+
+    LOBBY_TELEPORT_SUCCESS("lobby.teleport-success"),
+    LOBBY_UNAVAILABLE("lobby.unavailable"),
+
+    LOBBY_ASSIGNMENT_ASSIGNED("lobby-assignment.assigned"),
+    LOBBY_ASSIGNMENT_REASON("lobby-assignment.reason"),
+    LOBBY_ASSIGNMENT_TELEPORT_SUCCESS("lobby-assignment.teleport-success"),
+    LOBBY_ASSIGNMENT_TELEPORT_STATUS("lobby-assignment.teleport-status"),
+    LOBBY_ASSIGNMENT_NO_WORLD("lobby-assignment.no-world"),
+    LOBBY_ASSIGNMENT_SPAWN_INVALID("lobby-assignment.spawn-invalid"),
+    LOBBY_ASSIGNMENT_FAILED_WORLD("lobby-assignment.failed-world"),
+    LOBBY_ASSIGNMENT_FAILED("lobby-assignment.failed"),
+    LOBBY_ASSIGNMENT_REDIRECTED("lobby-assignment.redirected");
+
+    private final String path;
+
+    MessageKey(String path) {
+        this.path = path;
+    }
+
+    public String path() {
+        return path;
+    }
+}

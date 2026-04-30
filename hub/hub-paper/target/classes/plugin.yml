@@ -1,0 +1,19 @@
+name: Hub
+version: '0.1.1-SNAPSHOT'
+main: com.yourserver.hub.HubPlugin
+api-version: '1.21'
+authors:
+  - yourserver
+description: Готовый плагин для рабочего лобби.
+softdepend:
+  - PlaceholderAPI
+commands:
+  hubcore:
+    description: Диагностика ядра хаба и команда перезагрузки.
+    usage: /hubcore
+  hub:
+    description: Телепорт на спавн хаба.
+    usage: /hub
+  sethub:
+    description: Установить спавн хаба.
+    usage: /sethub [global|world <name>]

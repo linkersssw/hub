@@ -1,0 +1,9 @@
+schema-version: 1
+spawns:
+  global:
+    world: world
+    x: 8.608959612670288
+    y: 24.0
+    z: 8.621337789382514
+    yaw: 3.738809585571289
+    pitch: 1.06806480884552

@@ -1,0 +1,71 @@
+package com.yourserver.hub.message;
+
+public final class MessagePlaceholders {
+    public static final String PREFIX = "prefix";
+    public static final String PLAYER = "player";
+    public static final String ONLINE = "online";
+    public static final String MAX_ONLINE = "max_online";
+    public static final String WORLD = "world";
+    public static final String SERVER = "server";
+    public static final String MENU = "menu";
+    public static final String TIME = "time";
+    public static final String SECONDS = "seconds";
+    public static final String VERSION = "version";
+    public static final String STATUS = "status";
+    public static final String MODE = "mode";
+    public static final String ADAPTER = "adapter";
+    public static final String FALLBACK = "fallback";
+    public static final String TRANSPORT = "transport";
+    public static final String CHANNEL = "channel";
+    public static final String PENDING = "pending";
+    public static final String COUNT = "count";
+    public static final String RECONCILED = "reconciled";
+    public static final String CLOSED = "closed";
+    public static final String SUCCESSES = "successes";
+    public static final String FAILURES = "failures";
+    public static final String FILE = "file";
+    public static final String PATH = "path";
+    public static final String MESSAGE = "message";
+    public static final String SERVER_STATUS = "server_status";
+    public static final String SERVER_STATUS_COLOR = "server_status_color";
+    public static final String SERVER_PLAYERS = "server_players";
+    public static final String SERVER_MAX_PLAYERS = "server_max_players";
+    public static final String SERVER_ONLINE = "server_online";
+    public static final String ACTION = "action";
+    public static final String WORLD_NAME = "world_name";
+    public static final String STATE = "state";
+    public static final String REASON = "reason";
+    public static final String STATUS_COLOR = "status_color";
+    public static final String STATUS_COLORED = "status_colored";
+    public static final String CONNECT_CHANNEL = "connect_channel";
+    public static final String STATUS_CHANNEL = "status_channel";
+    public static final String INTERVAL = "interval";
+    public static final String TIMEOUT = "timeout";
+    public static final String STALE_SECONDS = "stale_seconds";
+    public static final String UPDATED_AT = "updated_at";
+    public static final String STATUS_PENDING = "status_pending";
+    public static final String CONNECT_PENDING = "connect_pending";
+    public static final String SERVER_IDS = "server_ids";
+    public static final String EXTRA = "extra";
+    public static final String PLAYERS = "players";
+    public static final String MAX_PLAYERS = "max_players";
+    public static final String ROLE = "role";
+    public static final String MODE_ID = "mode_id";
+    public static final String STRATEGY = "strategy";
+    public static final String DEFAULT_WORLD = "default_world";
+    public static final String STATES = "states";
+    public static final String LAST = "last";
+    public static final String LIVE_PLAYERS = "live_players";
+    public static final String CAPACITY = "capacity";
+    public static final String SOFT_CAPACITY = "soft_capacity";
+    public static final String ACCEPTING = "accepting";
+    public static final String AVAILABLE = "available";
+    public static final String SPAWN_ID = "spawn_id";
+    public static final String PER_WORLD_SPAWN = "per_world_spawn";
+    public static final String SPAWN_SOURCE = "spawn_source";
+    public static final String SELECTED = "selected";
+    public static final String CANDIDATES = "candidates";
+
+    private MessagePlaceholders() {
+    }
+}

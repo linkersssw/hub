@@ -1,0 +1,17 @@
+E:\production_plugins\hub\hub-paper\src\test\java\com\yourserver\hub\command\HubCoreCommandLobbyDebugTest.java
+E:\production_plugins\hub\hub-paper\src\test\java\com\yourserver\hub\config\ConfigServiceReloadStateTest.java
+E:\production_plugins\hub\hub-paper\src\test\java\com\yourserver\hub\config\ConfigServiceSpawnDataTest.java
+E:\production_plugins\hub\hub-paper\src\test\java\com\yourserver\hub\config\LobbyConfigValidationTest.java
+E:\production_plugins\hub\hub-paper\src\test\java\com\yourserver\hub\config\MessagesResourceTest.java
+E:\production_plugins\hub\hub-paper\src\test\java\com\yourserver\hub\config\TypedConfigEnumParsingTest.java
+E:\production_plugins\hub\hub-paper\src\test\java\com\yourserver\hub\join\JoinServiceLobbyDistributionTest.java
+E:\production_plugins\hub\hub-paper\src\test\java\com\yourserver\hub\lobby\LobbyAssignmentTelemetryTest.java
+E:\production_plugins\hub\hub-paper\src\test\java\com\yourserver\hub\lobby\LobbyDistributionServiceTest.java
+E:\production_plugins\hub\hub-paper\src\test\java\com\yourserver\hub\lobby\LobbyWorldRegistryTest.java
+E:\production_plugins\hub\hub-paper\src\test\java\com\yourserver\hub\lobby\provisioning\BukkitWorldLoadServiceTest.java
+E:\production_plugins\hub\hub-paper\src\test\java\com\yourserver\hub\lobby\provisioning\LobbySpawnChunkPreloaderTest.java
+E:\production_plugins\hub\hub-paper\src\test\java\com\yourserver\hub\menu\ServerSelectorMenuResourceTest.java
+E:\production_plugins\hub\hub-paper\src\test\java\com\yourserver\hub\proxy\ServerStatusFormatterTest.java
+E:\production_plugins\hub\hub-paper\src\test\java\com\yourserver\hub\proxy\VelocityProxyServiceTest.java
+E:\production_plugins\hub\hub-paper\src\test\java\com\yourserver\hub\reload\ReloadReconciliationServiceTest.java
+E:\production_plugins\hub\hub-paper\src\test\java\com\yourserver\hub\spawn\SpawnServiceTest.java

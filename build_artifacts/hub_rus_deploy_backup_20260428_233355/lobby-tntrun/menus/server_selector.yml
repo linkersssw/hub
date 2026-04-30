@@ -1,0 +1,27 @@
+schema-version: 1
+
+id: server_selector
+title: "<dark_gray>Server Selector"
+size: 27
+
+filler:
+  enabled: true
+  item:
+    material: GRAY_STAINED_GLASS_PANE
+    name: " "
+
+items:
+  tnt_run:
+    slot: 13
+    item:
+      material: TNT
+      amount: 1
+      name: "<red><bold>TNT Run"
+      lore:
+        - "<gray>TNT Run lobby"
+        - "<gray>Status: <server_status_color><server_status>"
+        - "<yellow>Click to join"
+    actions:
+      - type: CLOSE_MENU
+      - type: PROXY_CONNECT
+        server: lobby-tntrun

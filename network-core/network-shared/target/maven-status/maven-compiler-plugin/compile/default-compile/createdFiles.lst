@@ -1,0 +1,9 @@
+com\yourserver\network\shared\proxy\ProxyServerStatusEntry.class
+com\yourserver\network\shared\proxy\ProxyConnectResponse.class
+com\yourserver\network\shared\proxy\ProxyServerStatus.class
+com\yourserver\network\shared\proxy\ProxyServerStatusRequest.class
+com\yourserver\network\shared\proxy\ProxyConnectStatus.class
+com\yourserver\network\shared\proxy\ProxyServerStatusResponse.class
+com\yourserver\network\shared\proxy\ProxyChannels.class
+com\yourserver\network\shared\proxy\ProxyTransportCodec.class
+com\yourserver\network\shared\proxy\ProxyConnectRequest.class
